@@ -24,8 +24,8 @@
     .nav { position: sticky; top: 38px; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding-inline: 7.5vw; background: #12100e; }
     .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 640; }
     .brand img { width: 40px; height: 40px; object-fit: contain; }
-    .nav-links { display: none; gap: 22px; }
-    .nav-links a { text-decoration: none; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .nav-links { display: flex; gap: 14px; overflow: auto; }
+    .nav-links a { text-decoration: none; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
     .phone { text-decoration: none; font-weight: 640; }
     [id] { scroll-margin-top: 124px; }
     .hero { display: grid; gap: 22px; padding: 12px 0 28px; align-items: end; }
@@ -67,7 +67,7 @@
     @media (min-width: 900px) {
       body { margin-bottom: 0; }
       .dock { display: none; }
-      .nav-links { display: flex; }
+      .nav { flex-wrap: nowrap; }
       .hero { grid-template-columns: .8fr 1.2fr; align-items: center; padding: 28px 0 48px; }
       .scopes { grid-template-columns: repeat(4, 1fr); }
       .estimate { grid-template-columns: .8fr 1.2fr; align-items: start; }
@@ -93,13 +93,19 @@
     <a href="index.html">Lite</a>
     <a href="option-1.html">Option 1</a>
     <a href="option-2.html" aria-current="page">Option 2</a>
+    <a href="option-3.html">Option 3</a>
   </nav>
   <header class="nav">
     <a class="brand" href="option-2.html"><img src="assets/logo.png" alt="A&amp;K Drywall">A&amp;K Drywall</a>
     <nav class="nav-links" aria-label="Page">
-      <a href="#scopes">The wall</a>
-      <a href="#work">Projects</a>
-      <a href="#estimate">Estimate</a>
+      <a href="option-2.html" aria-current="page">Home</a>
+      <a href="v2/about.html">About</a>
+      <a href="v2/sectors.html">Project Sectors</a>
+      <a href="v2/services.html">Services</a>
+      <a href="v2/projects.html">Projects</a>
+      <a href="v2/approach.html">Why A&amp;K</a>
+      <a href="v2/safety.html">Safety</a>
+      <a href="v2/contact.html">Contact</a>
     </nav>
     <a class="phone" href="tel:+17802635193">780-263-5193</a>
   </header>

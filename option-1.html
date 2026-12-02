@@ -4,199 +4,67 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="A modern look at A&K Drywall. Steel studs, boarding, taping and finish for Edmonton commercial, multifamily and residential work. Family-owned since 2006.">
+  <meta name="description" content="A modern A&K Drywall site. Steel studs, boarding, taping and finish for Edmonton. Family-owned since 2006.">
   <title>A&amp;K Drywall · Modern · Option 1</title>
   <link rel="icon" href="favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;560;650;750&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/version-nav.css">
-  <style>
-    :root { --ink:#14171c; --muted:#5d6672; --line:#e4e7ec; --paper:#f3f5f8; --red:#d62231; --ease:cubic-bezier(.16,1,.3,1); }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0 0 84px; color: var(--ink); background: #fff; font: 16px/1.45 Outfit, Arial, sans-serif; }
-    a { color: inherit; }
-    img { display: block; max-width: 100%; }
-    .wrap { width: 85vw; margin: 0 auto; }
-    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
-    .bar { position: sticky; top: 38px; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; padding-inline: 7.5vw; background: #fff; border-bottom: 1px solid var(--line); }
-    .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 650; }
-    .brand img { width: 40px; height: 40px; object-fit: contain; }
-    .links { display: none; gap: 18px; }
-    .links a { text-decoration: none; font-size: 14px; font-weight: 560; color: var(--muted); }
-    .actions { display: flex; align-items: center; gap: 8px; }
-    .phone { text-decoration: none; font-weight: 650; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--red); color: #fff; font: inherit; font-weight: 650; text-decoration: none; cursor: pointer; }
-    .btn.line { background: #fff; color: var(--ink); border: 1px solid #cfd3da; }
-    [id] { scroll-margin-top: 120px; }
-    .page { display: grid; gap: 22px; padding: 22px 0 8px; }
-    .kicker { margin: 0 0 8px; color: var(--red); font-size: 13px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
-    h1 { margin: 0; font-size: clamp(40px, 6vw, 68px); line-height: .96; letter-spacing: -.045em; font-weight: 650; }
-    .lede { margin: 12px 0 0; color: var(--muted); max-width: 34ch; }
-    .stages { margin: 0; border-radius: 24px; overflow: hidden; background: var(--paper); }
-    .stages img { width: 100%; height: auto; }
-    .captions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
-    .captions li { font-size: 13px; font-weight: 650; }
-    .captions span { display: block; color: var(--red); font-size: 11px; letter-spacing: .08em; }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-    .chips a { text-decoration: none; background: var(--paper); border-radius: 999px; padding: 8px 12px; font-size: 14px; font-weight: 560; }
-    .work { display: grid; gap: 0; margin-top: 8px; }
-    .work a { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line); text-decoration: none; }
-    .work b { font-size: 20px; letter-spacing: -.02em; }
-    .work em { display: block; color: var(--muted); font-style: normal; font-size: 14px; }
-    .status { color: var(--red); font-size: 12px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; }
-    h2 { margin: 28px 0 8px; font-size: 28px; letter-spacing: -.03em; }
-    details { border-top: 1px solid var(--line); padding: 12px 0; }
-    summary { cursor: pointer; font-weight: 650; }
-    details p { margin: 8px 0 0; color: var(--muted); }
-    .office { display: grid; gap: 4px; margin-top: 8px; }
-    .office a { color: var(--red); font-weight: 650; }
-    .rail { background: var(--paper); border-radius: 24px; padding: 16px; }
-    .rail h2 { margin: 0 0 8px; font-size: 22px; }
-    .switch { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
-    .switch button { min-height: 40px; border-radius: 999px; border: 0; background: #fff; font: inherit; font-weight: 650; cursor: pointer; }
-    .switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-    label { display: grid; gap: 4px; margin-bottom: 8px; font-size: 13px; font-weight: 650; }
-    input, select, textarea { width: 100%; border: 1px solid #d5d8de; border-radius: 12px; padding: 12px; font: inherit; background: #fff; color: var(--ink); }
-    textarea { min-height: 76px; resize: vertical; }
-    .trap { position: absolute; left: -9999px; }
-    .fine { color: var(--muted); font-size: 13px; }
-    .quote-note { margin: 0; font-weight: 650; }
-    footer { color: var(--muted); font-size: 13px; padding: 12px 0 20px; }
-    .dock { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; display: grid; grid-template-columns: 1fr 1.3fr; gap: 8px; }
-    @media (min-width: 900px) {
-      body { margin-bottom: 0; }
-      .dock { display: none; }
-      .links { display: flex; }
-      .page { grid-template-columns: 1.35fr .65fr; align-items: start; gap: 28px; }
-      .intro { grid-column: 1; }
-      .stages, .captions, .more { grid-column: 1; }
-      .rail { grid-column: 2; grid-row: 1 / span 5; position: sticky; top: 118px; padding: 20px; }
-      .work { grid-template-columns: 1fr 1fr; column-gap: 28px; }
-      .work a:nth-child(odd) { border-right: 0; }
-    }
-    @media (hover: hover) {
-      .chips a, .work a, .links a, .btn { transition: transform .35s var(--ease), color .35s var(--ease), background .35s var(--ease); }
-      .chips a:hover, .links a:hover { color: var(--red); }
-      .work a:hover b { color: var(--red); }
-      .btn:hover { transform: translateY(-2px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .chips a, .work a, .links a, .btn { transition: none; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/o1.css">
 </head>
 <body>
   <nav class="version-nav" aria-label="Versions">
     <a href="index.html">Lite</a>
     <a href="option-1.html" aria-current="page">Option 1</a>
     <a href="option-2.html">Option 2</a>
+    <a href="option-3.html">Option 3</a>
   </nav>
-  <header class="bar">
-    <a class="brand" href="option-1.html"><img src="assets/logo.png" alt="A&amp;K Drywall">A&amp;K Drywall</a>
-    <nav class="links" aria-label="Page">
-      <a href="#stages">The wall</a>
-      <a href="#work">Projects</a>
-      <a href="#estimate">Estimate</a>
+  <header class="site">
+    <a class="brand" href="option-1.html"><img src="assets/logo.png" alt="">A&amp;K Drywall</a>
+    <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="option-1.html" aria-current="page">Home</a>
+      <a href="v1/about.html">About</a>
+      <a href="v1/sectors.html">Project Sectors</a>
+      <a href="v1/services.html">Services</a>
+      <a href="v1/projects.html">Projects</a>
+      <a href="v1/approach.html">Why A&amp;K</a>
+      <a href="v1/safety.html">Safety</a>
+      <a href="v1/contact.html">Contact</a>
     </nav>
-    <div class="actions">
-      <a class="phone" href="tel:+17802635193">780-263-5193</a>
-      <a class="btn" href="#estimate">Free estimate</a>
-    </div>
+    <a class="phone" href="tel:+17802635193">780-263-5193</a>
   </header>
-  <main class="wrap page">
-    <div class="intro">
-      <p class="kicker">Edmonton drywall · since 2006</p>
-      <h1>Studs. Board. Tape. Finish.</h1>
-      <p class="lede">Commercial buildings, apartments, and homes. One family-owned crew.</p>
-    </div>
-    <figure class="stages" id="stages"><img src="assets/stages.svg" alt="Steel studs, hung board, taped joints, and a finished wall"></figure>
-    <ol class="captions">
-      <li><span>01</span>Steel studs</li>
-      <li><span>02</span>Boarding</li>
-      <li><span>03</span>Tape</li>
-      <li><span>04</span>Finish</li>
-    </ol>
-    <form class="rail" id="estimate" data-quote>
-      <h2>Free estimate</h2>
-      <div class="switch" role="group" aria-label="Project">
-        <button type="button" aria-pressed="true" data-type="Commercial">A building</button>
-        <button type="button" aria-pressed="false" data-type="Residential">A home</button>
+  <main class="wrap">
+    <section class="hero">
+      <div class="reveal">
+        <p class="kicker">Edmonton drywall · since 2006</p>
+        <h1>The wall, in motion.</h1>
+        <p class="lede">Studs, board, tape and a finish. Commercial buildings, apartments and homes.</p>
+        <div class="row">
+          <a class="btn red" href="v1/contact.html">Free estimate</a>
+          <a class="btn" href="v1/services.html">See the scopes</a>
+        </div>
       </div>
-      <label>Name *<input name="name" required autocomplete="name"></label>
-      <label>Phone *<input name="phone" type="tel" required autocomplete="tel"></label>
-      <label>Type
-        <select name="type" id="type"><option>Commercial</option><option>Multifamily</option><option>Residential</option><option>Other</option></select>
-      </label>
-      <label>Scope *<textarea name="details" required placeholder="Address and the stages you need."></textarea></label>
-      <label class="trap" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn" type="submit">Request estimate</button>
-      <p class="fine">Preview only. Call <a href="tel:+17802635193">780-263-5193</a>.</p>
-    </form>
-    <div class="more">
-      <div class="chips">
-        <a href="#estimate">Insulation</a>
-        <a href="#estimate">Texture &amp; paint</a>
-        <a href="#estimate">Fire-rated</a>
-        <a href="#estimate">DensGlass</a>
-        <a href="#estimate">T-bar</a>
-        <a href="#estimate">Concrete lifting</a>
+      <figure class="stage reveal"><img src="assets/stages.svg" alt="Steel studs, hung board, taped joints and a finished wall"></figure>
+    </section>
+    <section class="cards">
+      <a class="reveal" href="v1/about.html"><strong><span data-count="20">20</span> years</strong><span>Family-owned since 2006.</span></a>
+      <a class="reveal" href="v1/sectors.html"><strong>Three sectors</strong><span>Commercial, multifamily, residential.</span></a>
+      <a class="reveal" href="v1/services.html"><strong>In house</strong><span>Framing through the final finish.</span></a>
+      <a class="reveal" href="v1/projects.html"><strong>On site now</strong><span>Gill Manor, Baldwin, Kingsway, Southern Village.</span></a>
+    </section>
+    <section style="padding:28px 0">
+      <h2 class="reveal">Move through the company</h2>
+      <div class="cards">
+        <a class="reveal" href="v1/services.html"><strong>Services</strong><span>Board, insulation, mud, texture, paint, T-bar.</span></a>
+        <a class="reveal" href="v1/projects.html"><strong>Projects</strong><span>Past, underway and next.</span></a>
+        <a class="reveal" href="v1/approach.html"><strong>Why A&amp;K</strong><span>One contact. Coordinated stages.</span></a>
+        <a class="reveal" href="v1/safety.html"><strong>Safety</strong><span>Ask the office for current credentials.</span></a>
       </div>
-      <h2 id="work">On the buildings</h2>
-      <div class="work">
-        <a href="#estimate"><span class="status">Now</span><span><b>Gill Manor</b><em>Gill Built</em></span></a>
-        <a href="#estimate"><span class="status">Now</span><span><b>Baldwin Estates</b><em>Zat Enterprises</em></span></a>
-        <a href="#estimate"><span class="status">Now</span><span><b>Kingsway Professional Center</b><em>KNN</em></span></a>
-        <a href="#estimate"><span class="status">Now</span><span><b>Southern Village</b><em>Underway</em></span></a>
-        <a href="#estimate"><span class="status">Next</span><span><b>McKernan Apartments</b><em>Westrich</em></span></a>
-        <a href="#estimate"><span class="status">Next</span><span><b>91st</b><em>HASCO</em></span></a>
-        <a href="#estimate"><span class="status">Done</span><span><b>Westpointe Greens</b><em>Seymour Pacific</em></span></a>
-        <a href="#estimate"><span class="status">Done</span><span><b>Jardin Apartments</b><em>Seymour Pacific</em></span></a>
-        <a href="#estimate"><span class="status">Done</span><span><b>Gill Villa</b><em>Gill Built</em></span></a>
-        <a href="#estimate"><span class="status">Done</span><span><b>Gill Estates</b><em>Gill Built</em></span></a>
-        <a href="#estimate"><span class="status">Done</span><span><b>10021 83rd Ave</b><em>Lakeview</em></span></a>
-      </div>
-      <h2 id="answers">Answers</h2>
-      <details open>
-        <summary>Where do you work?</summary>
-        <p>Edmonton and surrounding communities. Office at 5105 55 Ave.</p>
-      </details>
-      <details>
-        <summary>One scope, or the whole wall?</summary>
-        <p>Either. Board only, or studs, insulation, tape, texture and paint with one contact.</p>
-      </details>
-      <details>
-        <summary>Who owns the company?</summary>
-        <p>Founded in 2006 by Joga Dhothar and his brothers. His family has led it for the last 10 years.</p>
-      </details>
-      <details>
-        <summary>Safety credentials?</summary>
-        <p>Ask the office. We share current safety information for the project you are bidding.</p>
-      </details>
-      <div class="office">
-        <a href="tel:+17802635193">780-263-5193</a>
-        <a href="tel:+17808033626">780-803-3626</a>
-        <a href="mailto:office@akdrywall.ca">office@akdrywall.ca</a>
-      </div>
-    </div>
+    </section>
   </main>
-  <footer class="wrap">© <span data-year></span> A&amp;K Drywall · Edmonton</footer>
-  <div class="dock">
-    <a class="btn line" href="tel:+17802635193">Call</a>
-    <a class="btn" href="#estimate">Free estimate</a>
-  </div>
+  <footer class="wrap">5105 55 Ave, Edmonton · <a href="mailto:office@akdrywall.ca">office@akdrywall.ca</a> · <a href="tel:+17802635193">780-263-5193</a></footer>
+  <script src="assets/nav.js"></script>
+  <script src="assets/motion.js"></script>
   <script src="assets/quote.js"></script>
-  <script>
-    const type = document.getElementById("type");
-    document.querySelectorAll(".switch button").forEach((button) => {
-      button.addEventListener("click", () => {
-        document.querySelectorAll(".switch button").forEach((item) => item.setAttribute("aria-pressed", "false"));
-        button.setAttribute("aria-pressed", "true");
-        type.value = button.dataset.type;
-      });
-    });
-  </script>
 </body>
 </html>

@@ -2,10 +2,47 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="refresh" content="0; url=index.html#estimate">
-  <link rel="canonical" href="index.html#estimate">
   <title>Contact | A&amp;K Drywall</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/version-nav.css">
+  <link rel="stylesheet" href="assets/lite.css">
 </head>
-<body><p><a href="index.html#estimate">Continue to A&amp;K Drywall</a></p></body>
+<body>
+  <nav class="version-nav" aria-label="Versions"><a href="index.html" aria-current="page">Lite</a><a href="option-1.html">Option 1</a><a href="option-2.html">Option 2</a><a href="option-3.html">Option 3</a></nav>
+  <header class="site">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="">A&amp;K Drywall</a>
+    <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="sectors.html">Project Sectors</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="approach.html">Why A&amp;K</a><a href="safety.html">Safety</a><a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap hero">
+    <p class="kicker">Contact</p>
+    <h1>Request <em>a quote.</em></h1>
+    <div class="split">
+      <div class="panel">
+        <p>5105 55 Ave, Edmonton, Alberta</p>
+        <p><a href="mailto:office@akdrywall.ca">office@akdrywall.ca</a></p>
+        <p><a href="tel:+17802635193">780-263-5193</a><br><a href="tel:+17808033626">780-803-3626</a></p>
+        <p class="muted">Edmonton and surrounding communities.</p>
+      </div>
+      <form class="quote" data-quote>
+        <label>Full name *<input name="name" required autocomplete="name"></label>
+        <label>Phone number *<input name="phone" type="tel" required autocomplete="tel"></label>
+        <label>Email address *<input name="email" type="email" required autocomplete="email"></label>
+        <label>Project type<select name="type"><option>Residential</option><option>Commercial</option><option>Multifamily</option><option>Other</option></select></label>
+        <label>Project details *<textarea name="details" required></textarea></label>
+        <label class="trap" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn" type="submit">Submit request</button>
+        <p class="fine">Preview only. This request is not emailed.</p>
+      </form>
+    </div>
+  </main>
+  <footer class="wrap">© <span data-year></span> A&amp;K Drywall</footer>
+  <script src="assets/nav.js"></script>
+  <script src="assets/quote.js"></script>
+</body>
 </html>
