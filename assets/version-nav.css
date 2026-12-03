@@ -37,3 +37,8 @@
   outline: 2px solid #fff;
   outline-offset: 2px;
 }
+
+@media (max-width: 520px) {
+  .version-nav { gap: 2px; padding: 0 6px; }
+  .version-nav a { letter-spacing: .06em; padding: 6px 7px; font-size: 10px; white-space: nowrap; }
+}
